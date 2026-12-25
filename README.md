@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌴 Horizon Tourism and Travel Management System
 
 Welcome to the **Lanka Tourism and Travel Management System**, a comprehensive, full-stack web application designed to streamline tourism and travel operations in Sri Lanka. 
@@ -97,3 +98,7 @@ Contributions, issues, and feature requests are welcome!
 
 ## 📜 License
 This project is licensed under the MIT License.
+=======
+# Horizon-Tourism-and-Travel-Management-System
+Horizon Tourism and Travel Management System is a digital platform designed to improve Sri Lanka's tourism industry by connecting tourists, hotels, transport providers, and tour guides. It offers accommodation reservations, transport and tour guide management, chatbot assistance, secure payments, customer inquiries, and review management.
+>>>>>>> 40d0f9113d8fb76c9609698cacb5c04c8f76ec43
